@@ -1,0 +1,39 @@
+
+p {
+    color: blue;
+    font-size: 18px;
+}
+#unique {
+    background-color: lightyellow;
+    color: red;
+    padding: 15px;
+    border: 2px solid orange;
+}
+.one {
+    color: green;
+    font-weight: bold;
+}
+.two {
+    color: purple;
+    font-style: italic;
+}
+a[href*="http"] {
+    color: red;
+    text-decoration: none;
+}
+a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+p::first-letter {
+    font-size: 30px;
+    color: red;
+    font-weight: bold;
+}
+li:nth-child(even) {
+    background-color: lightblue;
+}
+h2::before {
+    content: "★ ";
+    color: orange;
+}
